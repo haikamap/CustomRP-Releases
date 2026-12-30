@@ -1,21 +1,25 @@
-# CustomRP cho Windows
+# Orbit RPC cho Windows
 
-**[Tải CustomRP mới nhất](https://github.com/haikamap/CustomRP-Releases/releases/latest)** · Giao diện tiếng Việt và tiếng Anh · .NET Framework 4.8
+**[Tải Orbit RPC mới nhất](https://github.com/haikamap/CustomRP-Releases/releases/latest)** · Windows x64 · Tiếng Việt và English
 
-Tùy chỉnh Discord Rich Presence, chuyển nhanh giữa hai thẻ, lưu mẫu và chọn game ngay trong ứng dụng.
+Orbit RPC là tên mới của CustomRP Studio. Ứng dụng giúp bạn soạn trạng thái Discord Rich Presence, lưu mẫu, quản lý hai thẻ RPC và tìm game trong thư viện.
 
 ## Cài đặt
 
-1. Trong phần **Assets**, tải tệp có tên `CustomRP-v…-Windows.zip`. Hai mục **Source code** chỉ chứa tài liệu của trang tải.
-2. Giải nén toàn bộ vào một thư mục có quyền ghi. Giữ các tệp DLL và thư mục `vi` cạnh `CustomRP.GameMenu.exe`.
-3. Mở Discord Desktop và chạy `CustomRP.GameMenu.exe`. Xem **HUONG-DAN.txt** trong gói để thiết lập.
+1. Trong **Assets**, chọn tệp ZIP có tên bắt đầu bằng `OrbitRPC-` và kết thúc bằng `-Windows.zip`. Hai mục **Source code** do GitHub tạo chỉ chứa tài liệu của trang tải.
+2. Thoát bản cũ ở khay hệ thống rồi giải nén ZIP vào một thư mục riêng.
+3. Mở Discord Desktop và chạy **OrbitRPC.exe**. Xem **README.md** trong gói tải để biết cách dùng.
 
-## Cập nhật
+## Cập nhật từ CustomRP
 
-Từ v1.1.0, chọn **Cài đặt → Kiểm tra cập nhật**. Khi có phiên bản mới, bấm **Tải bản mới**. Thoát hẳn CustomRP từ khay hệ thống rồi giải nén đè vào thư mục cũ. Nếu đang dùng v1, hãy tải thủ công lần đầu từ liên kết phía trên.
+- Bản Rust tiếp tục đọc cài đặt và mẫu ở `%LOCALAPPDATA%\CustomRP-Studio`. Nếu từng bật tự khởi động cho EXE cũ, hãy tắt và bật lại tùy chọn này trong **Cài đặt**.
+- Khi chưa có cấu hình Rust, ứng dụng tìm mẫu và cài đặt cũ của CustomRP C#. Bạn cũng có thể bấm **Mở** để nhập tệp `.crp` hoặc `.xml`.
+- Để tìm bản mới, vào **Cài đặt → Kiểm tra cập nhật**. [CustomRP v1.2.0](https://github.com/haikamap/CustomRP-Releases/releases/tag/v1.2.0) vẫn có sẵn nếu cần quay lại bản C#.
 
-Ứng dụng chỉ kiểm tra phiên bản khi bạn yêu cầu. Mẫu RPC cá nhân nằm trong `%LOCALAPPDATA%\CustomRP.GameMenu\Profiles`. Nếu dùng dịch vụ tải ảnh riêng, hãy lưu ý rằng ai có liên kết ảnh cũng xem được ảnh.
+## Lưu ý
+
+Bộ lọc **Quét Hoạt động** đối chiếu tên game trong 30 ngày gần đây với danh mục cục bộ. Discord quyết định tiến độ huy hiệu và nhiệm vụ. Hãy kiểm tra trực tiếp trong Discord nếu thiếu thẻ hoặc danh sách video trống.
 
 ## English
 
-Download the **Windows ZIP** under [Releases](https://github.com/haikamap/CustomRP-Releases/releases/latest), extract all files and run `CustomRP.GameMenu.exe` alongside Discord Desktop. For updates, use **Settings → Check for updates**, download the new package, quit CustomRP from the tray and extract into the same folder.
+Download the **Windows x64 ZIP** from [Releases](https://github.com/haikamap/CustomRP-Releases/releases/latest), quit the previous app from the system tray, extract the ZIP and run **OrbitRPC.exe** alongside Discord Desktop. Orbit RPC keeps the existing CustomRP Studio data folder. Use **Settings → Check for updates** to find new versions.
